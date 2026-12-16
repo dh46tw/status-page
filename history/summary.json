@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "emct-coa-cadastre",
     "status": "down",
-    "uptime": "93.33%",
+    "uptime": "93.32%",
     "uptimeDay": "27.01%",
     "uptimeWeek": "25.19%",
     "uptimeMonth": "7.18%",
-    "uptimeYear": "90.64%",
+    "uptimeYear": "90.63%",
     "time": 1179,
     "timeDay": 1904,
     "timeWeek": 1965,
@@ -82,7 +82,7 @@
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 845,
-      "2026-12-16": 219,
+      "2026-12-16": 285,
       "2026-12-15": 957
     }
   }
