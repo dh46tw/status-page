@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 140,
-    "timeDay": 142,
+    "timeDay": 134,
     "timeWeek": 124,
-    "timeMonth": 145,
+    "timeMonth": 143,
     "timeYear": 130,
     "dailyMinutesDown": {}
   },
@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "emct-coa-cadastre",
     "status": "down",
-    "uptime": "93.03%",
-    "uptimeDay": "3.60%",
-    "uptimeWeek": "21.36%",
+    "uptime": "93.02%",
+    "uptimeDay": "3.59%",
+    "uptimeWeek": "20.45%",
     "uptimeMonth": "7.30%",
-    "uptimeYear": "90.18%",
+    "uptimeYear": "90.17%",
     "time": 1150,
     "timeDay": 976,
     "timeWeek": 1625,
@@ -84,7 +84,7 @@
       "2026-12-11": 845,
       "2026-12-16": 1051,
       "2026-12-15": 957,
-      "2026-12-18": 115,
+      "2026-12-18": 207,
       "2026-12-17": 1440
     }
   }
