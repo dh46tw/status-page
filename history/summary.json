@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 140,
-    "timeDay": 165,
-    "timeWeek": 92,
-    "timeMonth": 140,
+    "timeDay": 182,
+    "timeWeek": 107,
+    "timeMonth": 144,
     "timeYear": 131,
     "dailyMinutesDown": {}
   },
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "emct-coa-cadastre",
     "status": "down",
-    "uptime": "91.49%",
-    "uptimeDay": "32.39%",
-    "uptimeWeek": "13.46%",
+    "uptime": "91.35%",
+    "uptimeDay": "17.45%",
+    "uptimeWeek": "8.54%",
     "uptimeMonth": "11.94%",
-    "uptimeYear": "87.74%",
+    "uptimeYear": "87.52%",
     "time": 1161,
-    "timeDay": 1916,
-    "timeWeek": 1286,
+    "timeDay": 0,
+    "timeWeek": 1459,
     "timeMonth": 1758,
-    "timeYear": 1272,
+    "timeYear": 1273,
     "dailyMinutesDown": {
       "2026-01-04": 315,
       "2026-01-03": 403,
@@ -94,8 +94,9 @@
       "2026-12-26": 1288,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-28": 159,
-      "2026-12-27": 1304
+      "2026-12-28": 974,
+      "2026-12-27": 1304,
+      "2026-12-29": 374
     }
   }
 ]
