@@ -13,7 +13,7 @@
     "time": 140,
     "timeDay": 137,
     "timeWeek": 125,
-    "timeMonth": 142,
+    "timeMonth": 143,
     "timeYear": 131,
     "dailyMinutesDown": {}
   },
@@ -22,16 +22,16 @@
     "url": "$COA_SEARCH_CADASTRE_LATLNG",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "emct-coa-cadastre",
-    "status": "down",
-    "uptime": "91.01%",
-    "uptimeDay": "56.69%",
+    "status": "up",
+    "uptime": "90.87%",
+    "uptimeDay": "0.01%",
     "uptimeWeek": "20.11%",
     "uptimeMonth": "11.56%",
-    "uptimeYear": "86.94%",
-    "time": 1165,
-    "timeDay": 1442,
-    "timeWeek": 1271,
-    "timeMonth": 1658,
+    "uptimeYear": "86.73%",
+    "time": 1164,
+    "timeDay": 612,
+    "timeWeek": 1139,
+    "timeMonth": 1583,
     "timeYear": 1270,
     "dailyMinutesDown": {
       "2026-01-04": 315,
@@ -99,7 +99,8 @@
       "2026-12-29": 983,
       "2026-12-31": 623,
       "2026-12-30": 1440,
-      "2027-01-01": 344
+      "2027-01-02": 35,
+      "2027-01-01": 1440
     }
   }
 ]
